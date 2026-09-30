@@ -4,7 +4,7 @@ Fadeout is a movie and TV discovery web app powered by [The Movie Database (TMDB
 
 **Live site:** [fadeout.venture31.com](https://fadeout.venture31.com)
 
-https://fadeout.venture31.com/assets/images/Screenshot-homepage.jpg
+![homepage](https://fadeout.venture31.com/assets/images/Screenshot-homepage.jpg)
 
 ## Start here
 
