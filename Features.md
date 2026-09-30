@@ -6,7 +6,7 @@ The home page shows the top trending movies and TV shows as rows of poster cards
 
 - Code: `js/main.js`, `js/movies.js`, `js/tv.js`
 
-![trending-toggle](https://fadeout.venture31.com/Screenshot-trending-toggle.jpg)
+![trending-toggle](https://fadeout.venture31.com/assets/images/Screenshot-trending-toggle.jpg)
 
 ## Search
 
@@ -14,7 +14,7 @@ Search looks through movies and TV shows at the same time and shows the results 
 
 - Code: `js/multiSearch.js`, `search.html`
 
-![search](https://fadeout.venture31.com/Screenshot-search.jpg)
+![search](https://fadeout.venture31.com/assets/images/Screenshot-search.jpg)
 
 ## Title details
 
@@ -30,7 +30,7 @@ The panel gathers this from several TMDB requests at once, so it loads quickly.
 
 - Code: `js/indexLightbox.js`, `js/embedVideo.js`
 
-![lightbox](https://fadeout.venture31.com/Screenshot-lightbox.jpg)
+![lightbox](https://fadeout.venture31.com/assets/images/Screenshot-lightbox.jpg)
 
 ## Watch for Free
 
