@@ -25,4 +25,4 @@ https://fadeout.venture31.com/assets/images/Screenshot-homepage.jpg
 - **API proxy:** a small Node.js server with no outside packages
 - **Hosting:** cPanel, deployed from GitHub with Git Version Control
 
-Built by **Joseph Dennis**, hosted @ venture31.com
+Built by **Joseph Dennis**, hosted @ venture31.com.
